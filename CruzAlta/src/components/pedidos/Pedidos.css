@@ -1,0 +1,36 @@
+.bg-personalized{
+    background-color: #901C1C;
+}
+
+.titulo{
+    color:#901C1C;
+}
+
+.btn-delivery {
+  background-color: white !important;
+  color: black !important;
+  border-color: #901C1C !important;
+}
+
+.btn-delivery:hover,
+.btn-delivery:focus,
+.btn-delivery:active,
+.btn-delivery:visited {
+  background-color: #901C1C !important; /* o mismo bordó */
+  color: black !important;
+  border-color: white !important;
+  box-shadow: none !important;
+}
+.btn-delivery.selected {
+  background-color: #901C1C !important;
+  border-color: #ffffff !important;
+  color: white !important;
+}
+
+.colorbutton:disabled {
+  background-color: white !important;
+  color: #901C1C !important;
+  border: 1px solid #901C1C !important;
+  cursor: not-allowed;
+  opacity: 1; /* Quitar el efecto gris por defecto de Bootstrap */
+}
